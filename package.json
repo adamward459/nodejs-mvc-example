@@ -21,7 +21,7 @@
     "eslint": "10.17.0",
     "eslint-plugin-import": "2.32.0",
     "jest": "30.5.2",
-    "nodemon": "3.1.14",
+    "nodemon": "3.1.15",
     "supertest": "7.3.2"
   },
   "dependencies": {
